@@ -5,12 +5,12 @@ __pycache__/
 *.pyo
 .DS_Store
 
-# 运行时生成（含本机路径，不入库）
-_env.local.sh
-_env.local.bat
+# 运行时生成（含本机绝对路径，不入库）
+**/_env.local.sh
+**/_env.local.bat
 
 # 运行产物：订阅回查数据库、订单状态、日志
-multiline-ultra-report/
+**/multiline-ultra-report/
 *.db
 *.db-journal
 *.log
@@ -19,5 +19,5 @@ multiline-ultra-report/
 截图/
 screenshots/
 
-# 第三方计费模块（Billing 9.1.0，版权归 Google，不随仓库分发）
-_plan_a_lib/modules/*.apk
+# 第三方计费模块（Play Billing 9.1.0，版权归 Google，不随仓库分发）
+**/modules/*.apk

@@ -1,0 +1,14 @@
+# Windows 批处理必须 CRLF，否则 cmd 执行会出问题
+*.bat       text eol=crlf
+*.cmd       text eol=crlf
+
+# macOS / *nix 脚本与 Python 一律 LF
+*.sh        text eol=lf
+*.command   text eol=lf
+*.py        text eol=lf
+*.md        text eol=lf
+
+# 二进制
+*.apk       binary
+*.db        binary
+*.png       binary

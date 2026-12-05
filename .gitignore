@@ -1,0 +1,23 @@
+# 依赖与运行产物
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# 运行时生成（含本机路径，不入库）
+_env.local.sh
+_env.local.bat
+
+# 运行产物：订阅回查数据库、订单状态、日志
+multiline-ultra-report/
+*.db
+*.db-journal
+*.log
+
+# 截图 / 录屏（可能含账号、卡号等隐私）
+截图/
+screenshots/
+
+# 第三方计费模块（Billing 9.1.0，版权归 Google，不随仓库分发）
+_plan_a_lib/modules/*.apk

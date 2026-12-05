@@ -1,0 +1,3 @@
+# mac 版依赖（由「一键安装环境.command」自动装进 .venv）
+# 16.x 才有 Java bridge；17.x 会让 Frida 脚本直接报错
+frida==16.5.9
